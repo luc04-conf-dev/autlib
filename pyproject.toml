@@ -1,6 +1,6 @@
 [project]
 name = "autlib"
-version = "0.1.0"
+version = "0.1.1"
 description = "Uma biblioteca humorística que torna a programação extremamente literal, previsível e sensível a mudanças."
 readme = "README.md"
 requires-python = ">=3.11"
